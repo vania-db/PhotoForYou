@@ -1,0 +1,16 @@
+body { min-height:100vh; display:flex; flex-direction:column; color:#25282b; }
+main { flex:1; }
+.hero { background:#fff; }
+.brand-mark { width:76px; height:76px; border:5px solid #f28a20; border-right-color:#292929; border-radius:50%; display:grid; place-items:center; font-weight:800; font-size:1.25rem; color:#f28a20; }
+.brand-mark span { color:#292929; }
+.carousel-visual { min-height:360px; display:flex; align-items:end; background-size:cover; background-position:center; }
+.visual-landscape { background:linear-gradient(120deg,#253b4b,#9bb6c5 48%,#e6b77d); }
+.visual-portrait { background:linear-gradient(120deg,#322b35,#8b6a58,#d6b49b); }
+.visual-event { background:linear-gradient(120deg,#344d37,#9ba86d,#e1c88e); }
+.carousel-caption { position:static; width:100%; padding:3rem 1rem 2rem; background:linear-gradient(transparent,rgba(0,0,0,.65)); }
+.cta-panel { background:#e9ecef; border-radius:0 0 .35rem .35rem; }
+.category-card { min-height:190px; padding:2rem 1rem; border-radius:.35rem; color:white; text-align:center; display:flex; flex-direction:column; justify-content:center; box-shadow:inset 0 0 0 2000px rgba(0,0,0,.18); }
+.category-landscape { background:linear-gradient(135deg,#7aa4c7,#e6bd83); }
+.category-portrait { background:linear-gradient(135deg,#433b43,#b18b72); }
+.category-events { background:linear-gradient(135deg,#65805b,#d2bd85); }
+.site-footer { margin-top:auto; }
